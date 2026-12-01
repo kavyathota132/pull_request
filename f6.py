@@ -1,0 +1,1 @@
+print("file f6 created in dev")
